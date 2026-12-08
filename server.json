@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Main-Thing-Social/mcp",
+  "title": "main thing",
+  "description": "Read-only main thing TikTok workspace patterns, tests, and weekly performance.",
+  "version": "0.1.0",
+  "websiteUrl": "https://mainthing.social",
+  "repository": {
+    "url": "https://github.com/Main-Thing-Social/mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.mainthing.social/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://mainthing.social/favicon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ]
+}
