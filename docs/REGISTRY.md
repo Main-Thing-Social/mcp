@@ -5,7 +5,7 @@ Registry name: **`io.github.Main-Thing-Social/mcp`** (matches `name` in `server.
 ## Prerequisites
 
 1. **Public GitHub:** `Main-Thing-Social/mcp` (this repo)
-2. **Hosted MCP** responds at `https://mcp.mainthing.social/mcp`
+2. **Hosted MCP** responds at `https://mainthing-backend.onrender.com/mcp`
 3. **GitHub login** with org access: `mcp-publisher login github`
 
 ## Publish

@@ -11,7 +11,7 @@ This repository is **public documentation and registry metadata** for the hosted
   "mcpServers": {
     "main thing": {
       "type": "http",
-      "url": "https://mcp.mainthing.social/mcp"
+      "url": "https://mainthing-backend.onrender.com/mcp"
     }
   }
 }

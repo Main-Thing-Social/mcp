@@ -12,7 +12,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.mainthing.social/mcp"
+      "url": "https://mainthing-backend.onrender.com/mcp"
     }
   ],
   "icons": [
